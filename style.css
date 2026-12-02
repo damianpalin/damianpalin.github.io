@@ -23,7 +23,7 @@ h1 em{color:var(--blue);font-weight:inherit;font-style:normal}
 .intro>p:not(.label){max-width:39ch;color:var(--sub);font-size:1.15rem;margin:24px 0}
 .button{display:inline-block;background:var(--navy);color:white;padding:11px 20px;text-decoration:none;font-weight:650;border-radius:4px}
 .button:hover{background:var(--blue)}
-.hero-art{margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.hero-art{margin:0;align-self:start;display:flex;flex-direction:column}
 .artwork{aspect-ratio:1.18;background:#142343 url("mineral-growth.webp") center/cover no-repeat;border-radius:0px}
 figcaption{color:var(--sub);font-size:.875rem;margin-top:9px}
 .section{padding-block:60px;scroll-margin-top:12px}
