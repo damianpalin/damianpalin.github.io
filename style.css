@@ -56,13 +56,6 @@ h3{font-size:1.65rem;letter-spacing:-.02em}
 @media(max-width:850px){.wrap{width:calc(100% - 56px)}.hero{gap:26px}.artwork{aspect-ratio:1}}
 @media(max-width:650px){.wrap{width:calc(100% - 36px)}.mast{align-items:flex-start;flex-direction:column;gap:16px}nav{gap:10px 20px}.hero,.feature,.themes{grid-template-columns:1fr}.hero{padding-block:38px}.artwork{aspect-ratio:1.55}.section{padding-block:42px}.papers li{gap:12px}.themes article{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body,
-.brand,
-.brand span,
-h1,
-h2,
-h3 {
-  font-family: Helvetica, Arial, sans-serif;
-}
+
 
 
