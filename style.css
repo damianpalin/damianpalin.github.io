@@ -1,0 +1,58 @@
+:root{color-scheme:light;--ink:#17243a;--sub:#41526a;--blue:#254e80;--line:#cbd6e2;--paper:#f8fafc;--pale:#eaf1f8;--navy:#101c35;--display:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:.23em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #477dc3;outline-offset:5px}
+.wrap{width:min(1200px,calc(100% - 112px));margin-inline:auto}
+.skip{position:absolute;top:10px;left:10px;transform:translateY(-180%);padding:8px 14px;background:white;z-index:2}
+.skip:focus{transform:none}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-size:1.55rem;font-weight:bold;text-decoration:none;line-height:1.12}
+.brand span{display:block;color:var(--sub);font:500 .875rem/1.5 system-ui,sans-serif;margin-top:5px}
+nav{display:flex;gap:clamp(16px,3vw,44px);flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;color:var(--blue)}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(26px,5vw,75px);padding-block:58px 65px;align-items:center}
+.label{margin:0 0 15px;color:var(--blue);font-size:.875rem;letter-spacing:.085em;text-transform:uppercase;font-weight:700}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0}
+h1{font-size:clamp(3.55rem,6.6vw,6.65rem);letter-spacing:-.06em}
+h1 em{color:var(--blue);font-weight:400}
+.intro>p:not(.label){max-width:39ch;color:var(--sub);font-size:1.15rem;margin:24px 0}
+.button{display:inline-block;background:var(--navy);color:white;padding:11px 20px;text-decoration:none;font-weight:650;border-radius:4px}
+.button:hover{background:var(--blue)}
+.hero-art{margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.artwork{aspect-ratio:1.18;background:#142343 url("mineral-growth.webp") center/cover no-repeat;border-radius:9px}
+figcaption{color:var(--sub);font-size:.875rem;margin-top:9px}
+.section{padding-block:60px;scroll-margin-top:12px}
+#research{border-top:1px solid var(--line)}
+h2{font-size:clamp(2.4rem,4.4vw,4.15rem);letter-spacing:-.045em;margin-bottom:32px}
+h3{font-size:1.65rem;letter-spacing:-.02em}
+.feature{background:var(--navy);color:white;padding:clamp(24px,4vw,52px);border-radius:8px;display:grid;grid-template-columns:.75fr 1fr;gap:26px}
+.feature .label{color:#bbd4f4}
+.feature h3{font-size:clamp(2.2rem,4vw,3.8rem)}
+.feature p:not(.label){margin:0 0 15px;color:#e3edf8}
+.text-link{font-weight:650}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:25px}
+.themes article{padding:24px 26px;background:white;border:1px solid var(--line);border-radius:8px}
+.themes p{color:var(--sub);max-width:55ch}
+.themes a{color:var(--blue)}
+.band{background:var(--pale)}
+.papers{list-style:none;padding:0;margin:0}
+.papers li{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-top:1px solid #b7c8db}
+.papers li:last-child{border-bottom:1px solid #b7c8db}
+.papers h3{font-size:1.35rem}
+.papers a{text-decoration:none}
+.papers a:hover{text-decoration:underline}
+.papers p{margin:8px 0 0;color:var(--sub)}
+.papers time{color:var(--blue);font-weight:650}
+.contact{background:var(--navy);color:white}
+.contact .label{color:#bbd4f4}
+.contact h2{margin-bottom:16px}
+.contact .button{background:#e8f1fb;color:var(--navy)}
+.contact .button:hover{background:#c9def6}
+.foot{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-block:23px;color:var(--sub);font-size:.9rem}
+@media(max-width:850px){.wrap{width:calc(100% - 56px)}.hero{gap:26px}.artwork{aspect-ratio:1}}
+@media(max-width:650px){.wrap{width:calc(100% - 36px)}.mast{align-items:flex-start;flex-direction:column;gap:16px}nav{gap:10px 20px}.hero,.feature,.themes{grid-template-columns:1fr}.hero{padding-block:38px}.artwork{aspect-ratio:1.55}.section{padding-block:42px}.papers li{gap:12px}.themes article{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
