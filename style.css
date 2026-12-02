@@ -15,7 +15,7 @@ a:hover{text-decoration-thickness:2px}
 nav{display:flex;gap:clamp(16px,3vw,44px);flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:600;color:var(--blue)}
 nav a:hover{text-decoration:underline}
-.hero{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(26px,5vw,75px);padding-block:58px 65px;align-items:start}
+.hero{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);gap:clamp(26px,5vw,75px);padding-block:58px 65px;align-items:start}
 
 .hero.research-project{padding-block:24px 48px;align-items:start}
 .research-project h3{font-size:clamp(2rem,4vw,4rem);font-weight:700}
