@@ -17,8 +17,8 @@ nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:1fr 1.12fr;gap:clamp(26px,5vw,75px);padding-block:58px 65px;align-items:center}
 .label{margin:0 0 15px;color:var(--blue);font-size:.875rem;letter-spacing:.085em;text-transform:uppercase;font-weight:700}
 h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0}
-h1{font-size:clamp(3.55rem,6.6vw,6.65rem);letter-spacing:-.06em}
-h1 em{color:var(--blue);font-weight:400}
+h1{font-size:clamp(3.55rem,6.6vw,6.65rem);letter-spacing:-.06em;font-weight: 700}
+h1 em{color:var(--blue);font-weight:inherit;font-style:normal}
 .intro>p:not(.label){max-width:39ch;color:var(--sub);font-size:1.15rem;margin:24px 0}
 .button{display:inline-block;background:var(--navy);color:white;padding:11px 20px;text-decoration:none;font-weight:650;border-radius:4px}
 .button:hover{background:var(--blue)}
