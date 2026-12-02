@@ -10,7 +10,7 @@ a:hover{text-decoration-thickness:2px}
 .skip:focus{transform:none}
 .mast{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}
 .brand{font-family:var(--display);font-size:1.55rem;font-weight:bold;text-decoration:none;line-height:1.12}
-.brand span{display:block;color:var(--sub);font:500 .875rem/1.5 system-ui,sans-serif;margin-top:5px}
+.brand span{display:block;color:var(--sub);font:500 .875rem/1.5 Helvetica;margin-top:5px}
 nav{display:flex;gap:clamp(16px,3vw,44px);flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:600;color:var(--blue)}
 nav a:hover{text-decoration:underline}
