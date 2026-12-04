@@ -63,5 +63,78 @@ h3{font-size:1.65rem;letter-spacing:-.02em}
 @media(max-width:650px){.wrap{width:calc(100% - 36px)}.mast{align-items:flex-start;flex-direction:column;gap:16px}nav{gap:10px 20px}.hero,.feature,.themes{grid-template-columns:1fr}.hero{padding-block:38px}.artwork{aspect-ratio:1.55}.section{padding-block:42px}.papers li{gap:12px}.themes article{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+#people .group-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
+#people .member-list {
+  display: grid;
+  gap: 36px;
+  margin-top: 24px;
+}
+
+.pi-profile > h3 {
+  margin: 0 0 16px;
+}
+
+.pi-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 42px;
+  align-items: start;
+}
+
+.pi-photo {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.pi-name {
+  margin: 10px 0 4px;
+  font-size: 1.125rem;
+}
+
+.pi-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: .875rem;
+}
+
+.pi-links img {
+  display: block;
+}
+
+.pi-links a[href*="linkedin.com"] img {
+  filter: invert(1);
+}
+
+.pi-details > p:first-child {
+  margin-top: 0;
+}
+
+.pi-details h4 {
+  margin: 20px 0 4px;
+}
+
+.pi-details ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 650px) {
+  .pi-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
 
