@@ -66,7 +66,7 @@ h3{font-size:1.65rem;letter-spacing:-.02em}
 .papers p{margin:8px 0 0;color:var(--sub)}
 .papers time{color:var(--blue);font-weight:650}
 .contact{background:var(--navy);color:white}
-.contact .label{color:#bbd4f4}
+.contact .label{color:#fff}
 .contact h2{margin-bottom:16px}
 .contact .button{background:#e8f1fb;color:var(--navy)}
 .contact .button:hover{background:#c9def6}
