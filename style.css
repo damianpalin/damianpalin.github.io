@@ -76,6 +76,7 @@ h3{font-size:1.65rem;letter-spacing:-.02em}
 }
 
 .pi-profile > h3 {
+  font-size: clamp(2rem, 3vw, 3rem);
   margin: 0 0 16px;
 }
 
