@@ -118,6 +118,10 @@ h3{font-size:1.65rem;letter-spacing:-.02em}
   filter: invert(1);
 }
 
+.pi-details {
+  font-size: 1.15rem;
+}
+
 .pi-details > p:first-child {
   margin-top: 0;
 }
