@@ -9,7 +9,20 @@ a:hover{text-decoration-thickness:2px}
 .wrap{width:min(1200px,calc(100% - 112px));margin-inline:auto}
 .skip{position:absolute;top:10px;left:10px;transform:translateY(-180%);padding:8px 14px;background:white;z-index:2}
 .skip:focus{transform:none}
-.mast{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}
+
+.mast {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
 .brand{font-family:var(--display);font-size:1.55rem;font-weight:bold;text-decoration:none;line-height:1.12}
 .brand span{display:block;color:var(--sub);font:700 .875rem/1.5 Georgia,serif;margin-top:5px}
 nav{display:flex;gap:clamp(16px,3vw,44px);flex-wrap:wrap}
