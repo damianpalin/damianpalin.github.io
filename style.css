@@ -45,7 +45,7 @@ h1 em{color:var(--blue);font-weight:inherit;font-style:normal}
 .artwork{aspect-ratio:1.18;background:#142343 url("mineral-growth.webp") center/cover no-repeat;border-radius:0px}
 figcaption{color:var(--sub);font-size:.875rem;margin-top:9px}
 .section{padding-block:60px;scroll-margin-top:12px}
-#research{border-top:1px solid var(--line)}
+
 h2{font-size:clamp(2.4rem,4.4vw,4.15rem);letter-spacing:-.045em;margin-bottom:32px}
 h3{font-size:1.65rem;letter-spacing:-.02em}
 .feature{background:var(--navy);color:white;padding:clamp(24px,4vw,52px);border-radius:8px;display:grid;grid-template-columns:.75fr 1fr;gap:26px}
